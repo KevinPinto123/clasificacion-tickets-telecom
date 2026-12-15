@@ -1,0 +1,7 @@
+Data/
+Excel/
+output/
+__pycache__/
+*.pkl
+*.log
+.venv/

@@ -1,0 +1,51 @@
+# Unicas palabras que se conservan en la copia anonimizada. Revisadas a mano.
+# No incluye nombres de personas, lugares, empresas operadoras o contratistas, ni siglas sin identificar.
+sitio de alarma preventivo usar formularios fecha id hora departamento interna elemento tecnologia masiva
+descripcion nombre gestor planta no prioridad radio energia codigo local acceso tipo mantenimiento movil
+afectacion capa modo se en tablero con total inspeccion tx plata por transporte huawei operaciones revisar ac
+la ericsson baterias general arribo banco parcial el abastecimiento equipo para clasico revision failure datos
+corte sin atencion dwdm acciones fuerza cuadro remedy rectificadores modulos descarga bastidor controlada
+distribucion suministro pozo oro bronce name principal donde secundario problema nokia su hw nodo imprevisto bbu
+netact caida alarmas grupo sdh coordina personal del si que unavailable afectados odu nce idu clientes los falla
+electrogeno service valida proveedor distinguished equipos plmn red base inicio equipamiento tiene heartbeat
+carga aislado to site clima especialidad bandeja asignada detalle ip condensador is noc evaporador averia antena
+pm remoto deriva diagnostico soporte central the neteco station plm cm problem sector previas mrbts gestion link
+proactivo apoyo sistema cableado estatico cell solar alarm of criticidad proteccion nodeb las down out fault
+operador tanque hibrido al mensual bajo transferencia automatica banda limpieza potencia device corregir
+comunicarse panel sala calidad territorio este intermitencias servicio estado fallo offline encuentra critico
+unit sitios control incidencia paso punto programado backhaul presento externas combustible ticket salida
+transformador gigabitethernet condensadores pararrayos trafo adicional adicionales residencia segundo segunda
+motivo encuentran puerto otros siguientes tecnicas nodeip alta recarga facilidades dependientes location derivar
+resumen operando source solicita connection solicitadas drops cantidad procede realizar caido error favor
+solicitante parte temperatura derivacion estacion ups port cliente not requiere transceiver evento zona in alto
+comunicacion nodetype pruebas power traslado traslados dia envio activa rru uno cambio communication observa end
+degradacion minutos turno moviles primera desconocido nivel persistencia group deteccion subalarma correlacion
+administration lo poste shelf contacto agent new basico bsc responding requests vlan zonal direccion lado oficina
+bts contencion emergencia inventario residente tiempo bateria voltaje aire afectada capacidad gsm cuenta part
+side usuarios repuestos cuadrilla rtn rf rx galones interface rendimiento checklist timeout rnc estacionario
+enlace linea desde presenta coordinacion rectificador an breaker empresa utrancell encendido tecnico caidas tras
+correctivo asignado reales optix prueba visita monitoreo fitel dorsal yurimaguas reclamo cada haber superado ya
+coordinar validacion conductores disparado nuevo umts esta use tu acompanamiento dc autoriza slot connecting
+diesel acondicionado siguiente atenuacion desplazamiento informacion network trabajos motorizado wcdma cause
+tarea es terrestres validado desarrollos fo fuera and reviso llevar observaciones numero celdas un temp estimado
+instalacion missing team optica failed abastecer conmutacion actividades odf nueva cesada peticion formato type
+fibra gestionar problemas abierto responsable portatil verificacion null gasto state tunel circuito solo other
+between recojo provisional gasolina voz cpri mala volt segun resource if filtros comercial hardware verificar
+descarte modulo conectar aceite indication masivas laptop inversor afecta retiro gabinete vswr abnormal
+climatizacion mediciones jumper up trafico devolucion washing paneles cabecera opcional reiterada indica impacto
+external repuesto disabled adsl elevada medicion description kit line perdida cable channel controlador
+microcortes validar ftth solicitud element are solares status ddf escalar enodeb cual complemento off dias
+critical module destino recurrentes call entrega generar una arranque afectando revisa puertos notification horas
+servicios apertura mains diarios supervision input origen resolve olt dslam cercado subrack persiste residentes
+repetidor niveles baja trabajo indicar validan avanzada disconnected tienen threshold otro levantamiento time
+afectado concesionaria relay accion unreachable test adjunta verifica nms eth diaria evidencia pero celular
+asignacion order tarjeta aplica tambien tab satelitales atenuaciones posible specific board reset inconveniente
+grupos physical correo tramo industrial radiador intermitente modem notas centro function estimados outage flag
+continua electrogenos conectividad intermitencia presencia none current serviceunavailable gas reparacion reporta
+coordinados fail analisis entre protocol next et caso hasta senal porque enviar phase refrigerante locales
+maintenance warning last undervoltage address availability display apagado output variacion fan ping mdf urgencia
+cerca transmisiones significativo fija logical sites incluir parametros usuario evaluacion broken rate primario
+restauracion cortes crossed core activation via bandas antenna loop cables hay terceros remote medidor opticos
+mode bytes especialista satelital statistics debe sus infraestructura genera with nogestor toda receive sending
+escalamiento descartes digital fijo unstable respuesta torre trunk internet transmisor fluctuacion reiterado
+overheating conectores conexion alarmado depende do route router asignar imagen passive segunda auditoria ehs

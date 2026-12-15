@@ -1,0 +1,9 @@
+VERIFICACIÓN DE LA ANONIMIZACIÓN
+Registros                            : 166,715
+  entrenamiento / prueba             : 133,372 / 33,343
+Campos                               : id, tipo, categoria, particion, texto
+Palabras permitidas / usadas         : 686 / 684
+Palabras fuera de la lista           : 0
+Textos con algún número              : antes 166,328 | después 0
+Textos con '@'                       : antes 19,730 | después 0
+Textos vacíos tras anonimizar        : 1,017
